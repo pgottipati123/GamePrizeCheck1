@@ -17,11 +17,7 @@ provider:
   stage: ${opt:stage, 'prod'}
   memorySize: 512
   timeout: 15
-  # AWS Academy Learner Lab cannot create IAM roles, so the function uses the
-  # pre-made LabRole. On a personal AWS account, set LAMBDA_ROLE_ARN to another
-  # role ARN or delete this line to let Serverless create one.
-  iam:
-    role: ${env:LAMBDA_ROLE_ARN, 'arn:aws:iam::${aws:accountId}:role/LabRole'}
+  
   environment:
     NODE_ENV: production
     SUPABASE_URL: ${env:SUPABASE_URL}

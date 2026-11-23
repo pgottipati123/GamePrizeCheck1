@@ -1,5 +1,22 @@
 # GamePriceCheck
+## Live Application
 
+GamePriceCheck Prototype 3 is deployed publicly using AWS Amplify.
+
+**Live App:** https://main.d2h2v1pf7oruxj.amplifyapp.com
+
+The frontend is hosted with AWS Amplify. The backend API is deployed to AWS Lambda through the Serverless Framework and API Gateway, with Supabase providing the live database.
+
+### Demo Instructions
+
+No login is required.
+
+To test the application:
+1. Browse the Games, Consoles, and Accessories categories from the Home page.
+2. Search for a product such as "Zelda".
+3. Open a product to compare retailer prices, availability, and condition.
+4. Use Filter / Sort to refine product results.
+5. Favorites / Watchlist can be tested directly in the browser.
 A responsive web application that helps gamers and video game collectors search for and compare prices for physical video games, gaming consoles, and gaming accessories across multiple retailers and sellers.
 
 ## Purpose
